@@ -222,6 +222,11 @@ public class Magnet : MonoBehaviour
 
     //private GameManager.ActiveShotType _currentShotType;
 
+    
+    /// <summary>
+    ///  Make it so that the longer you charge the farther you shoot and match with the audio. Cap out after the audio ends with the current shoot force as the max.
+    /// </summary>
+    /// <returns></returns>
     private IEnumerator Shoot()
     {
         if (!_shotgunOnCooldown)
