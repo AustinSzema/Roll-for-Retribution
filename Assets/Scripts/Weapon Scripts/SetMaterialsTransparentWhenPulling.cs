@@ -46,6 +46,11 @@ public class SetMaterialsTransparentWhenPulling : MonoBehaviour
         _solidMaterials = new[] { new Material(_solidTrailMaterial) };
     }
 
+    public bool IsVisible()
+    {
+        return _attractMeshRenderer.isVisible;
+    }
+    
     private void Update()
     {
         if (_gameManager.pullingInDemons)

@@ -63,6 +63,7 @@ public class Magnet : MonoBehaviour
     private bool _usingShotgun = true;
 
     private bool canAttractWeapon = true;
+    
 
     private void Update()
     {
@@ -205,7 +206,11 @@ public class Magnet : MonoBehaviour
             
             foreach (Weapon magnetic in WeaponManager.weapons)
             {
-                magnetic.Snap();
+                if (magnetic.IsVisible())
+                {
+                    magnetic.Snap();    
+                }
+                
             }
             
             yield return new WaitForSeconds(_slamCooldown);
@@ -251,10 +256,13 @@ public class Magnet : MonoBehaviour
                         
             foreach (Weapon magnetic in WeaponManager.weapons)
             {
-                Rigidbody rb = magnetic.Rb;
-                if (rb != null)
+                if (magnetic.IsVisible())
                 {
-                    rb.isKinematic = false;
+                    Rigidbody rb = magnetic.Rb;
+                    if (rb != null)
+                    {
+                        rb.isKinematic = false;
+                    }
                 }
             }
 
@@ -262,14 +270,18 @@ public class Magnet : MonoBehaviour
             
             foreach (Weapon magnetic in WeaponManager.weapons)
             {
-                if (magnetic is PatternShot pattern)
+                if (magnetic.IsVisible())
                 {
-                    pattern.Shoot(transform.forward, index);
-                    index++;
-                }
-                else
-                {
-                    magnetic.Shoot(transform.forward);
+                    if (magnetic is PatternShot pattern)
+                    {
+                        pattern.Shoot(transform.forward, index);
+                        index++;
+                    }
+                    else
+                    {
+                        magnetic.Shoot(transform.forward);
+                    }
+                    
                 }
             }
             
@@ -294,7 +306,7 @@ public class Magnet : MonoBehaviour
         {
             foreach (Weapon magnetic in WeaponManager.weapons)
             {
-                if (magnetic.gameObject.activeInHierarchy)
+                if (magnetic.gameObject.activeInHierarchy && magnetic.IsVisible())
                 {
                     Rigidbody rb = magnetic.Rb;
 

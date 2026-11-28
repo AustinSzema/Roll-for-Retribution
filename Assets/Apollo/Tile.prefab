@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3309515014620710398
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8251581911101391694}
+  - component: {fileID: 1443753028732415455}
+  m_Layer: 0
+  m_Name: Tile
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8251581911101391694
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3309515014620710398}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -15, y: 0, z: -5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1601821661476435569}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1443753028732415455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3309515014620710398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 064c54f7e5f248c4cb97c18708b735c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  meshRenderer: {fileID: 464429918475504926}
+  randomMaterials:
+  - {fileID: 2100000, guid: 6d922e8c957b1bf48b4c77224044aca3, type: 2}
+  - {fileID: 2100000, guid: 0c7c9a7093789ba438e6115400d4e669, type: 2}
+  - {fileID: 2100000, guid: b315c451629d4c144b080e41851f98cc, type: 2}
+  - {fileID: 2100000, guid: 0fb6d840c3265dc478538e364d6daf75, type: 2}
+  - {fileID: 2100000, guid: bcf73808526025e4098b43e48cf2c3f8, type: 2}
+  - {fileID: 2100000, guid: bd8287773089ef2498baa9400bf5a2a6, type: 2}
+--- !u!1001 &1274634336731746714
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8251581911101391694}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_Name
+      value: Tile
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5828410326613770658}
+  m_SourcePrefab: {fileID: 100100000, guid: 05a9c976944d4b74da0f8e7d7e326d1b, type: 3}
+--- !u!23 &464429918475504926 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1274634336731746714}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1601821661476435569 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1274634336731746714}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2121477985816308939 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 05a9c976944d4b74da0f8e7d7e326d1b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1274634336731746714}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &5828410326613770658
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2121477985816308939}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.0000002, y: 0.10000002, z: 1.0000002}
+  m_Center: {x: 0, y: 0.05000001, z: 0}

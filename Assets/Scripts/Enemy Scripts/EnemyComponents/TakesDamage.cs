@@ -35,11 +35,14 @@ public class TakesDamage : EnemyComponent, IDamageable
     private SoundBuilder soundBuilder;
 
 
+    [SerializeField] private AudioSource hitAudioSource;
     
     protected virtual void Start()
     {
         Setup();
         soundBuilder = SoundManager.Instance.CreateSoundBuilder();
+        hitAudioSource.transform.parent = null;
+        hitAudioSource.transform.localScale = Vector3.one;
     }
     
 
@@ -75,8 +78,13 @@ public class TakesDamage : EnemyComponent, IDamageable
     public void takeDamage(float hitPoints)
     {
         //Debug.Log("Current health: " + _currentHealth + ", damage taken: " + hitPoints);
-        AudioManager.Instance.PlayHitSound();
-        soundBuilder.WithRandomPitch().WithPosition(transform.position).Play(soundData);
+        /*AudioManager.Instance.PlayHitSound();
+        soundBuilder.WithRandomPitch().WithPosition(transform.position).Play(soundData);*/
+
+        hitAudioSource.transform.position = transform.position;
+        Debug.Log($"HIT AUDIO SOURCE PLAYED AT {transform.position}");
+        hitAudioSource.Play();
+        
         _currentHealth -= hitPoints;
         
         EnemyHit();

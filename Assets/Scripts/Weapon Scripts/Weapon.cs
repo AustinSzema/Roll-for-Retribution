@@ -53,6 +53,12 @@ public abstract class Weapon : MonoBehaviour
         
     }*/
 
+    private SetMaterialsTransparentWhenPulling _setMaterialsTransparentWhenPulling;
+    
+    public bool IsVisible()
+    {
+        return _setMaterialsTransparentWhenPulling.IsVisible();
+    }
     private void OnEnable()
     {
         EyeballController.Instance.ModifyStats(this);
@@ -88,6 +94,7 @@ public abstract class Weapon : MonoBehaviour
     private void Awake()
     {
         Rb = GetComponent<Rigidbody>();
+        _setMaterialsTransparentWhenPulling = GetComponent<SetMaterialsTransparentWhenPulling>();
     }
 
 

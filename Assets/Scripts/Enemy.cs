@@ -109,11 +109,15 @@ public class Enemy : MonoBehaviour, IDamageable
         }
     }
 
+    [SerializeField] private AudioSource hitAudioSource;
     public void takeDamage(float hitPoints)
     {
         //_audioManager.PlayHitSound();
         //soundBuilder.WithRandomPitch().WithPosition(transform.position).Play(soundData);
 
+        hitAudioSource.transform.position = transform.position;
+        hitAudioSource.Play();
+        
         _currentHealth -= hitPoints;
         EnemyHit();
         if (_currentHealth <= 0)
@@ -124,7 +128,7 @@ public class Enemy : MonoBehaviour, IDamageable
         }
         else
         {
-            _audioManager.PlaySFXAtLocation(_enemyDamagedClip, transform.position);
+            /*_audioManager.PlaySFXAtLocation(_enemyDamagedClip, transform.position);*/
 
             if (gameObject.activeSelf)
             {

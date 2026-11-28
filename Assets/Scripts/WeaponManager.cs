@@ -34,7 +34,7 @@ public class WeaponManager : MonoBehaviour
         }
         foreach (ShopItemSO weapon in PlayerInventory.weapons)
         {
-            Vector3 randomOffset = Random.onUnitSphere * 20f;
+            Vector3 randomOffset = Random.onUnitSphere * 10f;
             Instantiate(weapon.itemPrefab, transform.position + randomOffset, Quaternion.identity);
         }
         weapons = FindObjectsByType<Weapon>(FindObjectsInactive.Include, FindObjectsSortMode.None).ToList();
