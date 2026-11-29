@@ -36,6 +36,8 @@ public class TakesDamage : EnemyComponent, IDamageable
 
 
     [SerializeField] private AudioSource hitAudioSource;
+
+    private SetObjectiveText _objectiveText;
     
     protected virtual void Start()
     {
@@ -43,6 +45,7 @@ public class TakesDamage : EnemyComponent, IDamageable
         soundBuilder = SoundManager.Instance.CreateSoundBuilder();
         hitAudioSource.transform.parent = null;
         hitAudioSource.transform.localScale = Vector3.one;
+        _objectiveText = FindFirstObjectByType<SetObjectiveText>();
     }
     
 
@@ -134,6 +137,9 @@ public class TakesDamage : EnemyComponent, IDamageable
         UnpauseEnemy();
         _deathParticles.transform.position = transform.position;
         _deathParticles.Play();
+        
+        _objectiveText.KilledAnEnemy();
+        
         
         //KillQuota.Instance.AddKills(enemyBase.enemySO.killThresholdValue);
 
