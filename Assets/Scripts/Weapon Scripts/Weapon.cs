@@ -14,7 +14,7 @@ public abstract class Weapon : MonoBehaviour
     [SerializeField] public Color color;
     [SerializeField] public int amount;
     [SerializeField] public int maxAmount;
-
+    [SerializeField] public float sizeInHandScale = 0.1f;
 
     // TODO: what the hell is this why are there two rigidbody references
     public Rigidbody Rb { get; private set; }

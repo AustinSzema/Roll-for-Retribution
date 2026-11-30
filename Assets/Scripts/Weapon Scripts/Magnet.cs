@@ -37,6 +37,7 @@ public class Magnet : MonoBehaviour
     [SerializeField] public float _shotgunCooldown = 3.0f;
 
 
+    [SerializeField] private Animator handAnimator;
 
 
     [Header("Player")]
@@ -143,7 +144,7 @@ public class Magnet : MonoBehaviour
             // TODO: Consider renaming _flightDuration to _flightFuel
             if (Input.GetMouseButton(0) && canAttractWeapon)
             {
-                
+                handAnimator.SetBool(Animator.StringToHash("IsPulling"), true);
                 _activateMagnet = true;
                 _audioManager.StartPullingSound();
                 transform.position = _handPosition.position;
@@ -154,6 +155,7 @@ public class Magnet : MonoBehaviour
 
             if (Input.GetMouseButtonUp(0))
             {
+                handAnimator.SetBool(Animator.StringToHash("IsPulling"), false);
                 _activateMagnet = false;
                 _audioManager.StopPullingSound();
                 _audioManager.PlayPullingEndSound();
@@ -195,6 +197,7 @@ public class Magnet : MonoBehaviour
     {
         if (!_slamOnCooldown)
         {
+            handAnimator.SetTrigger(Animator.StringToHash("Slam"));
             _slamOnCooldown = true;
             _audioManager.PlaySlamSound();
 
@@ -234,6 +237,8 @@ public class Magnet : MonoBehaviour
             _shotgunOnCooldown = true;
 
             _audioManager.PlayShotgunSound();
+            
+            
 
             // switch (_currentShotType)
             // {

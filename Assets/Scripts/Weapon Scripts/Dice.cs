@@ -16,7 +16,7 @@ public class Dice : Weapon
 
         if (distance < GameManager.Instance.snapRangeAroundHand) // TODO: this is dumb
         {
-            transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
+            transform.localScale = new Vector3(sizeInHandScale, sizeInHandScale, sizeInHandScale);
         }
         else
         {
