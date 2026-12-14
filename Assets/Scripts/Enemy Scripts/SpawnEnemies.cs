@@ -143,7 +143,7 @@ public class SpawnEnemies : MonoBehaviour
         while (InTriangle(enemyPosition, centralLocation, NoNoZoneLeft + centralLocation, NoNoZoneRight + centralLocation));
 
         enemyInstance.transform.position = enemyPosition + Vector3.up * 100f;
-        enemyInstance.GetComponentInChildren<EnemyBase>(true).gameObject.SetActive(true);
+        enemyInstance.transform.GetChild(0).gameObject.SetActive(true);
         EnemiesInScene++;
     }
 }
